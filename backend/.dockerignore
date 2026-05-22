@@ -1,0 +1,9 @@
+main
+ipam.db
+.git
+.gitignore
+.env
+.idea
+.vscode
+*.log
+data
